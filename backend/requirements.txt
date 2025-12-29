@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-multipart
+python-jose[cryptography]
+passlib[bcrypt]
+httpx
+pytest
+# AI & Image Processing
+numpy
+opencv-python-headless
+facenet-pytorch
+torch
+torchvision
+torchaudio
